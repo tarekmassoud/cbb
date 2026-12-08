@@ -14,7 +14,7 @@ cuisine: "Lebanese"
 course: "Main"
 tags: ["okra", "bamia", "beef", "stew", "lebanese"]
 keywords: ["bamia w roz", "بامية", "okra and meat stew", "lebanese okra stew"]
-video_url: "VIDEO_URL_PLACEHOLDER"
+video_url: "https://www.instagram.com/p/DfAGSh1Iigt/"
 featured: false
 date_published: "2026-10-27"
 ---

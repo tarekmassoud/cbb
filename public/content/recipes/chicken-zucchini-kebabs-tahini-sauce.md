@@ -14,7 +14,7 @@ cuisine: "Lebanese"
 course: "Main"
 tags: ["chicken", "kebabs", "zucchini", "tahini", "grilled"]
 keywords: ["chicken skewers", "chicken zucchini kebabs", "tahini sauce"]
-video_url: "VIDEO_URL_PLACEHOLDER"
+video_url: "https://www.instagram.com/p/DeYpFUQIXR_/"
 featured: false
 date_published: "2026-10-12"
 ---

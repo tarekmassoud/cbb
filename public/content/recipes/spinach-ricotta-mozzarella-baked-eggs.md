@@ -14,7 +14,7 @@ cuisine: "International"
 course: "Breakfast"
 tags: ["eggs", "spinach", "ricotta", "casserole", "brunch"]
 keywords: ["baked eggs", "eggs for breakfast", "spinach casserole"]
-video_url: "VIDEO_URL_PLACEHOLDER"
+video_url: "https://www.instagram.com/p/DgIBLqxIx-D/"
 featured: false
 date_published: "2026-11-26"
 ---

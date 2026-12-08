@@ -14,7 +14,7 @@ cuisine: "Lebanese"
 course: "Main"
 tags: ["musakhan", "chicken", "sumac", "onions", "taboon bread"]
 keywords: ["musakhan", "مسخن", "sumac chicken", "palestinian musakhan"]
-video_url: "VIDEO_URL_PLACEHOLDER"
+video_url: "https://www.instagram.com/p/Dev9hV7oUDP/"
 featured: false
 date_published: "2026-10-22"
 ---

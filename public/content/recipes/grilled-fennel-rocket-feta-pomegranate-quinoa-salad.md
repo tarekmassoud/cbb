@@ -14,7 +14,7 @@ cuisine: "International"
 course: "Salad & Side"
 tags: ["fennel", "quinoa", "rocket", "feta", "pomegranate", "salad"]
 keywords: ["grilled fennel salad", "quinoa bowl", "pomegranate feta salad"]
-video_url: "VIDEO_URL_PLACEHOLDER"
+video_url: "https://www.instagram.com/p/DfJsbY5oVIO/"
 featured: false
 date_published: "2026-11-03"
 ---

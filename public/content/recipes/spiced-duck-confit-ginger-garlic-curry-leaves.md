@@ -14,7 +14,7 @@ cuisine: "International"
 course: "Main"
 tags: ["duck", "confit", "spiced", "slow-cooked", "curry leaves"]
 keywords: ["duck confit", "canard", "spiced duck legs"]
-video_url: "VIDEO_URL_PLACEHOLDER"
+video_url: "https://www.instagram.com/p/DfiQL-4oPL0/"
 featured: false
 date_published: "2026-11-11"
 ---

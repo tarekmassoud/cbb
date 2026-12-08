@@ -14,7 +14,7 @@ cuisine: "International"
 course: "Salad & Side"
 tags: ["turnip", "gratin", "casserole", "bechamel", "baked"]
 keywords: ["turnip gratin", "creamy turnip casserole", "لفت"]
-video_url: "VIDEO_URL_PLACEHOLDER"
+video_url: "https://www.instagram.com/p/Df7OK0MIcWM/"
 featured: false
 date_published: "2026-11-19"
 ---

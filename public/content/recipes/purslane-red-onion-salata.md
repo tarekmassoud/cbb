@@ -14,7 +14,7 @@ cuisine: "Lebanese"
 course: "Salad & Side"
 tags: ["purslane", "salad", "sumac", "red onion", "lebanese"]
 keywords: ["purslane salad", "baqleh salad", "lebanese salata"]
-video_url: "VIDEO_URL_PLACEHOLDER"
+video_url: "https://www.instagram.com/p/DeegivNoQ_3/"
 featured: false
 date_published: "2026-10-16"
 ---

@@ -14,7 +14,7 @@ cuisine: "International"
 course: "Main"
 tags: ["pasta", "ground beef", "one-pan", "cheesy", "tex-mex"]
 keywords: ["cheesy taco pasta", "one pan pasta", "beef pasta bake"]
-video_url: "VIDEO_URL_PLACEHOLDER"
+video_url: "https://www.instagram.com/p/DeoGPd5oNzE/"
 featured: false
 date_published: "2026-10-19"
 ---

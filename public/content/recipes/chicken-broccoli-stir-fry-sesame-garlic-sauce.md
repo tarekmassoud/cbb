@@ -14,7 +14,7 @@ cuisine: "International"
 course: "Main"
 tags: ["chicken", "broccoli", "stir-fry", "sesame", "quick dinner"]
 keywords: ["chicken stir fry", "broccolini", "sesame garlic sauce"]
-video_url: "VIDEO_URL_PLACEHOLDER"
+video_url: "https://www.instagram.com/p/DfUnz-SoZ9g/"
 featured: false
 date_published: "2026-11-06"
 ---

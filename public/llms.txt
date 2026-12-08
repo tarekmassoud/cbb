@@ -24,6 +24,32 @@ Cooking Bel Beit is a recipe collection by Katia, the cook and mom behind @cooki
 
 ## All Recipes
 
+- [/recipe/homemade-chili-pepper-puree](/recipe/homemade-chili-pepper-puree): A simple cooked chili pepper purée, sealed under olive oil for long storage.
+- [/recipe/green-zaatar-almond-flour-crackers](/recipe/green-zaatar-almond-flour-crackers): Crisp almond flour crackers flecked with fresh green za'atar and toasted sesame seeds.
+- [/recipe/crispy-chicken-wings-creamy-garlic-sauce](/recipe/crispy-chicken-wings-creamy-garlic-sauce): Oven-baked crispy chicken wings seasoned with baking powder and paprika, served with a creamy garlic yogurt dip.
+- [/recipe/marinated-grilled-vegetable-antipasti](/recipe/marinated-grilled-vegetable-antipasti): Griddled aubergine, courgette, pepper, and mushrooms marinated in red wine vinegar and oregano.
+- [/recipe/mehshi-araa-ati3](/recipe/mehshi-araa-ati3): Small squash and eggplants stuffed with rice, chickpeas, and herbs, simmered in a tangy sumac-lemon tomato sauce.
+- [/recipe/homemade-basil-salt](/recipe/homemade-basil-salt): A simple two-ingredient seasoning salt made by blending and drying fresh basil with coarse salt.
+- [/recipe/cauliflower-sauteed-coriander-garlic](/recipe/cauliflower-sauteed-coriander-garlic): Roasted cauliflower florets tossed with garlic, fresh coriander, piment d'Espelette, and lemon.
+- [/recipe/pizza-without-dough](/recipe/pizza-without-dough): Crustless mini pizzas made from a ricotta and egg base, baked in a muffin tin and topped like a classic pizza.
+- [/recipe/marbled-chocolate-cream-cheese-brownies](/recipe/marbled-chocolate-cream-cheese-brownies): A rich chocolate brownie base topped with a creamy Puck cream cheese mixture, swirled together for a marbled effect.
+- [/recipe/kafta-eggplant-roulade-tomato-sauce](/recipe/kafta-eggplant-roulade-tomato-sauce): Roasted eggplant slices rolled around seasoned lamb kafta, baked over caramelized peppers and onions in tomato sauce.
+- [/recipe/frozen-chocolate-peanut-butter-figs](/recipe/frozen-chocolate-peanut-butter-figs): Fresh figs stuffed with peanut butter, topped with dark chocolate and toasted almonds, then frozen.
+- [/recipe/mtabbale-fasulya-sun-dried-tomatoes](/recipe/mtabbale-fasulya-sun-dried-tomatoes): A fresh new twist on fasulya mtabbalé, dressed with sun-dried tomatoes, balsamic vinegar, and piment d'Espelette.
+- [/recipe/savory-halloumi-olive-cake](/recipe/savory-halloumi-olive-cake): A savory loaf cake loaded with halloumi, black olives, caramelized onion, and oregano.
+- [/recipe/sesame-quinoa-kale-side-dish](/recipe/sesame-quinoa-kale-side-dish): A quick sesame-soy quinoa and kale side, perfect alongside a fried egg, meat, or chicken.
+- [/recipe/fig-cookies-you-shouldnt-miss](/recipe/fig-cookies-you-shouldnt-miss): Soft, buttery, slightly chewy oat cookies topped with fresh black figs — the perfect fig-season bake.
+- [/recipe/homemade-tortilla-bread](/recipe/homemade-tortilla-bread): Soft, homemade spelt flour tortillas, incredibly easy to make and so much better than store-bought.
+- [/recipe/tomato-peach-burrata-salad](/recipe/tomato-peach-burrata-salad): A no-cook summer salad of heirloom tomatoes, ripe peaches, cherries, and creamy burrata.
+- [/recipe/blueberry-coconut-scones](/recipe/blueberry-coconut-scones): Soft, tender wholemeal scones studded with dried and frozen blueberries and shredded coconut.
+- [/recipe/healthy-date-banana-brownies](/recipe/healthy-date-banana-brownies): Fudgy brownies naturally sweetened with dates, banana, and a drizzle of honey — no refined sugar needed.
+- [/recipe/shish-barak-kibbeh-creamy-goat-yogurt](/recipe/shish-barak-kibbeh-creamy-goat-yogurt): A comforting Lebanese favorite of shish barak and kibbeh simmered in a garlicky, mint-scented goat yogurt sauce.
+- [/recipe/baked-chicken-breasts-tomatoes-olives](/recipe/baked-chicken-breasts-tomatoes-olives): A quick, protein-packed sheet-pan chicken dinner with cherry tomatoes, green and black olives, and lemon.
+- [/recipe/watermelon-halloumi-salad](/recipe/watermelon-halloumi-salad): A refreshing summer salad of sweet watermelon and salty grilled halloumi with mint and a light vinaigrette.
+- [/recipe/creamy-baked-rigatoni-puck-four-cheese-sauce](/recipe/creamy-baked-rigatoni-puck-four-cheese-sauce): Rigatoni tossed in a creamy roasted aubergine and tomato sauce finished with Puck Four Cheese Sauce and melted mozzarella.
+- [/recipe/bubbly-fluffy-olive-sun-dried-tomato-focaccia](/recipe/bubbly-fluffy-olive-sun-dried-tomato-focaccia): Light, airy stretch-and-fold focaccia stuffed with black olives and sun-dried tomatoes.
+- [/recipe/asian-crushed-cucumber-salad](/recipe/asian-crushed-cucumber-salad): Smashed cucumbers tossed in a garlicky Asian-style dressing of soy sauce, rice vinegar, mirin, and sesame oil.
+- [/recipe/no-churn-ice-cream-three-ways](/recipe/no-churn-ice-cream-three-ways): Rich, creamy ice cream made with no machine — just whipped cream and condensed milk, in vanilla, chocolate, or mixed berry.
 - [/recipe/soft-summer-fruit-cake](/recipe/soft-summer-fruit-cake): A soft, moist cake with yogurt, coconut, and seasonal summer fruit.
 - [/recipe/whole-wheat-bulgur-with-summer-vegetables](/recipe/whole-wheat-bulgur-with-summer-vegetables): A simple one-pot whole wheat bulgur with zucchini, eggplant, peppers, and tomato sauce.
 - [/recipe/courgette-roulade-with-pesto-grilled-halloumi-and-fresh-vegetables](/recipe/courgette-roulade-with-pesto-grilled-halloumi-and-fresh-vegetables): A light courgette roulade filled with pesto, grilled halloumi, cucumber, tomatoes, and green pepper.
